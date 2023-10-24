@@ -1,7 +1,7 @@
 NOTE: THIS PAGE IS STILL WORK IN PROGRESS!
 ## Crafting
 ## Brewing
-## Smelting, Smoking, Blasting
+## Furnaces
 ## Haunting
 ## Smithing
 ## Trading
