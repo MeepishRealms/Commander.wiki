@@ -13,7 +13,7 @@
 | wildmask8403 | `wildmask` | | 
 | Vusagi6730 | `a.i.5688` | Jayden |
 | CaiiPotato | `kaobaishu` | Cai |
-| sadnathan | | |
+| sadnathan | `notreallynathan` | `Alan` |
 | Akuma0248400 | `akumaa3` | Aidan/Jett |
 | ForTheVermintide | `strawberryskaven` | Brandon |
 | BobTheBeast3374 | `texas_best_girl` | Trent |
