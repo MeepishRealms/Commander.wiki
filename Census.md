@@ -1,4 +1,4 @@
-The census is a list of useful information about the players on the MECA Minecraft server. Here you'll find information on what players are playing, their gamertag, their Discord username, their actual name, their affiliation with factions, and if they're a life keeper. For more information on the Life Vault program, check [this](https://github.com/MeepishRealms/Commander/wiki/Guides#life-vault) page.
+The census is a list of useful information about the players on the MECA Minecraft server. Here you'll find information on what players are playing, their gamertag, their Discord username, their actual name, their affiliation with factions, and if they're a life keeper. For more information on the Life Vault program, check [this](https://github.com/MeepishRealms/Commander/wiki/Guides#life-vault-program) page.
 ## Players  
 | Xbox Gamertag | Discord Username | Name |
 | --- | :---: | --- |
