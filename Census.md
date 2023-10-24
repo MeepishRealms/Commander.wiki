@@ -54,3 +54,12 @@
 | okbutdojae | `byuberry` | Kayla |  
 | SomethinExtraVA | `somethingextrava` | Madison |  
 | DestroyerDM2045 | `destroyer.__.` | Damian |
+
+## Life Vault 
+| Species Managed | Xbox Gamertag | Name |
+| :---: | :---: | --- |
+| Mangrove | CaiiPotato | Cai |
+| Spruce | ItIsRaccoon | Jeremy |
+| Kelp | King Gaming 562 | Gavin |
+| Bamboo | Matt229601 | Matt |
+| Jungle, Cocoa Beans, Mooshroom | BTomato47 | Ben |
