@@ -32,6 +32,7 @@ There aren't many rules to this server, but there *are* a few and these are non-
 
 ### Policies of War
 There are additionally policies during war. All previous rules still apply.
+- Keep all conflict in-game. This should not affect real life.
 - You must be in a **publicly** listed faction. (Listed in [Factions](https://github.com/MeepishRealms/Commander/wiki/Census#factions))
 - You must publicly announce on the discord server that you will be declaring war.
 - By declaring a war, your entire faction will be involved.
