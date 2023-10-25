@@ -1,5 +1,6 @@
 Welcome to the Commander wiki!<br>Here you can find information on Commander, recipes, and members of the MECA Minecraft server.
 
+Below is a list of some of the most useful pages.
 | Page | Description |
 | :---: | --- |
 | [Players](https://github.com/MeepishRealms/Commander/wiki/Census#players) | List of all players on the server. |
