@@ -20,7 +20,7 @@ Make sure your phone and console are on the same Internet network. Open the app 
 | :--- | :--- |
 | **Port** | `19132` | 
 
-Click Watch Ad and Run, wait for the ad to end, then close the ad. Make sure to keep the app open and running. Click add to favorite to skip manually entering the IP next time. Next, open Minecraft on your console, click [ Play ], and navigate to the "Friends" tab. The server should show up as a LAN World. Click it to join.
+Click "Watch Ad and Run", wait for the ad to end, then close the ad. Make sure to keep the app open and running. Click add to favorite to skip manually entering the IP next time. Next, open Minecraft on your console, click [ Play ], and navigate to the "Friends" tab. The server should show up as a LAN World. Click it to join.
 
 # Laws of the Land
 There aren't many rules to this server, but there *are* a few and these are non-negotiable.
