@@ -31,6 +31,13 @@ There aren't many rules to this server, but there *are* a few and these are non-
 - No intentionally creating lag on the server.
 - No killing, stealing, or destroying a Life Keeper's protected species. You can only request or take one/two offspring.
 
+### This is allowed!
+Please be aware that the following actions **ARE** allowed under the rules. Players may punish accordingly, but no administrative action will be taken.
+- Stealing (Items and/or land)
+- Killing
+- Mass looting
+- Terrain griefing around your base. (But not within 5 blocks of your base)
+
 ### Policies of War
 There are additionally policies during war. All previous rules still apply.
 - Keep all conflict in-game. This should not affect real life.
