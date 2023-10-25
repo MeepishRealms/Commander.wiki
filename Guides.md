@@ -29,6 +29,7 @@ There aren't many rules to this server, but there *are* a few and these are non-
 - No griefing player builds. You can get stolen from, but you are not allowed to grief builds unless it is a war base.
 - No hacking, using cheats such as x-ray, fullbright, or NBT Exploits.
 - No intentionally creating lag on the server.
+- No killing, stealing, or destroying a Life Keeper's protected species. You can only request or take one/two offspring.
 
 ### Policies of War
 There are additionally policies during war. All previous rules still apply.
@@ -42,4 +43,8 @@ There are additionally policies during war. All previous rules still apply.
 - Animals outside of decoration or pets (used as a weapon or resource) count as resources and can be looted/killed.
 
 # Life Vault Program
+The life vault program is a way for players to obtain creatures and plants not available in the world due to the world border. Life keepers are in charge of a species they choose. They have the responsibility to keep them safe and repopulate them. Upon request by any other member of the server, they must give them some of the offspring (saplings, seeds, animals, eggs, etc.), free of charge, in order for others to grow them as well.
+
+To apply to be a life keeper, message `_brugman` on Discord.  
+_Note: You can only keep one species of plant and animal at most. Certain species may be bundled together and count as only one. (Ex. mushrooms and mycelium, cocoa beans and jungle trees)_
 # Navigating the Repo
