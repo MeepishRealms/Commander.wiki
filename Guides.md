@@ -41,5 +41,5 @@ There are additionally policies during war. All previous rules still apply.
 - Player builds outside of war bases still cannot be griefed, but can be robbed.
 - Animals outside of decoration or pets (used as a weapon or resource) count as resources and can be looted/killed.
 
-## Life Vault Program
-## Navigating the Repo
+# Life Vault Program
+# Navigating the Repo
