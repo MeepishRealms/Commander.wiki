@@ -57,3 +57,13 @@ To apply to be a life keeper, message `_brugman` on Discord.
 _Note: You can only keep one species of plant and animal at most. Certain species may be bundled together and count as only one. (Ex. mushrooms and mycelium, cocoa beans and jungle trees)_
 
 # Navigating the Repo
+Navigating the GitHub Repo is easy. Here are the basics:
+For a more user-friendly experience, scroll to the top and select the "Wiki" tab. In the wiki you'll find information, guides, and recipes. Scroll to the bottom of each page to find a table of contents of the entire wiki. However, the wiki is not immediately updated to reflect every change immediately, nor does it tell you what changed in each version.
+
+To check all the changes manually, scroll up and select the "Code" tab. Scroll down until you see "Releases". It should be near the bottom for mobile, and to the right on computers. Click on the release (ex. v1.2.0 Dark Arts). A changelog of all the changes will be listed, as well as a download to that version of Commander if you want to use it in a testing world. (The `.mcaddon` file)
+
+If you want to view previous changelogs, scroll to the top, and find "Releases / vX.X.X", and click the blue "Releases" link. Scrolling down will now reveal previous changelogs and versions as well.
+
+If you want to stay on the bleeding edge and get sneak peeks at new changes, click the "Code" tab at the top of the page, then find "View Code" if you're on mobile. Then find the `behavior_packs` folder. Inside there will be multiple folders. The `functions` folder contains the world border, item bans, and the warning system. The `recipes` folder contains all the custom recipes in Commander. The `loot_tables/entities` folder contains custom mob drops and loot tables. The `scripts` folder contains the death coordinates.
+
+The only one that really matters is `recipes`. Each recipe is contained in its own JSON file. Thus, every file is ONE new recipe.
