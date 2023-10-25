@@ -10,7 +10,7 @@ The census is a list of useful information about the players on the MECA Minecra
 | WolfKing1326 | `Lista26#8806` | Daulton |
 | Fantaniel000 | `fantaniel` | Daniel B | 
 | noobwarrior123 | `zesteranch` | Marlon |
-| wildmask8403 | `wildmask` | | 
+| wildmask8403 | `wildmask` | Marc | 
 | Vusagi6730 | `a.i.5688` | Jayden |
 | CaiiPotato | `kaobaishu` | Cai |
 | sadnathan | `notreallynathan` | Alan |
@@ -49,3 +49,4 @@ The census is a list of useful information about the players on the MECA Minecra
 | Kelp | King Gaming 562 | Gavin |
 | Bamboo | Matt229601 | Matt |
 | Jungle,<br>Cocoa Beans,<br>Mooshroom | BTomato47 | Ben |
+| Frog | Vusagi6730 | Jayden |
