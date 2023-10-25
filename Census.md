@@ -1,5 +1,5 @@
 The census is a list of useful information about the players on the MECA Minecraft server. Here you'll find information on what players are playing, their gamertag, their Discord username, their actual name, their affiliation with factions, and if they're a life keeper. For more information on the Life Vault program, check [this](https://github.com/MeepishRealms/Commander/wiki/Guides#life-vault-program) page.
-## Players  
+# Players  
 | Xbox Gamertag | Discord Username | Name |
 | --- | :---: | --- |
 | BTomato47 | `_brugman` | Ben |
@@ -32,7 +32,7 @@ The census is a list of useful information about the players on the MECA Minecra
 | SomethinExtraVA | `somethingextrava` | Madison |  
 | DestroyerDM2045 | `destroyer.__.` | Damian |
 
-## Factions  
+# Factions  
 | Name of Faction | Member of | Members |
 | :---: | :---: | :---: |
 | The Fucking Awesome<br>Geniuses | | Matt229601,<br>King Gaming 562,<br>Dotjaypeg4929 |
@@ -41,7 +41,7 @@ The census is a list of useful information about the players on the MECA Minecra
 | The<br>Order of the Stone | | Fantaniel000,<br>noobwarrior123,<br>wildmask8403,<br>Vusagi6730,<br>CaiiPotato,<br>sadnathan |
 | NIGERIAN Pirates | | Akuma0248400,<br>ForTheVermintide,<br>BobTheBeast3374,<br>AntacidHare4235
 
-## Life Vault 
+# Life Vault 
 | Species Managed | Xbox Gamertag | Name |
 | :---: | :---: | :---: |
 | Mangrove | CaiiPotato | Cai |
