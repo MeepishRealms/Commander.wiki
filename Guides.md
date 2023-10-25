@@ -34,7 +34,8 @@ There aren't many rules to this server, but there *are* a few and these are non-
 ### This is allowed!
 Please be aware that the following actions **ARE** allowed under the rules. Players may punish accordingly, but no administrative action will be taken.
 - Stealing (Items and/or land)
-- Killing
+- Killing players, villagers, and animals used for resources
+- Killing pets (This is a gray area)
 - Mass looting
 - Terrain griefing around your base. (But not within 5 blocks of your base)
 
@@ -54,4 +55,5 @@ The life vault program is a way for players to obtain creatures and plants not a
 
 To apply to be a life keeper, message `_brugman` on Discord.  
 _Note: You can only keep one species of plant and animal at most. Certain species may be bundled together and count as only one. (Ex. mushrooms and mycelium, cocoa beans and jungle trees)_
+
 # Navigating the Repo
