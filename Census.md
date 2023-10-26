@@ -37,7 +37,7 @@ The census is a list of useful information about the players on the MECA Minecra
 | :---: | :---: | :---: |
 | The Fucking Awesome<br>Geniuses | | Matt229601,<br>King Gaming 562,<br>Dotjaypeg4929 |
 | The Butchers | Ironside Coalition | BTomato47,<br>Dezeray404 |
-| Ironside Coalition | | WolfKing1326 |
+| Ironside Coalition | | WolfKing1326,<br>MothraPlush |
 | The<br>Order of the Stone | | Fantaniel000,<br>noobwarrior123,<br>wildmask8403,<br>Vusagi6730,<br>CaiiPotato,<br>sadnathan |
 | NIGERIAN Pirates | | Akuma0248400,<br>ForTheVermintide,<br>BobTheBeast3374,<br>AntacidHare4235
 
