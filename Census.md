@@ -31,6 +31,7 @@ The census is a list of useful information about the players on the MECA Minecra
 | okbutdojae | `byuberry` | Kayla |  
 | SomethinExtraVA | `somethingextrava` | Madison |  
 | DestroyerDM2045 | `destroyer.__.` | Damian |
+| Ex129047 | `teleportbehindyou` | JP |
 
 # Factions  
 | Name of Faction | Member of | Members |
