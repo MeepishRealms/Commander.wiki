@@ -50,6 +50,18 @@ There are additionally policies during war. All previous rules still apply.
 - Player builds outside of war bases still cannot be griefed, but can be robbed.
 - Animals outside of decoration or pets (used as a weapon or resource) count as resources and can be looted/killed.
 
+# Currency Conversion
+Coins on the server will henceforth be referred to as MRC. (MeepishRealms Coin)  
+MRC is worth the following amounts:
+| Amount of Resource | Converts to... |  
+| :---: | :---: |
+| 32 Iron Ingots | 1 MRC | 
+| 64 Gold Ingots | 1 MRC |
+| **1 Diamond** | **2 MRC** | 
+| 1 Netherite Scrap | 32 MRC | 
+
+MRC can be used to buy from shops and can be exchanged by merchants for resources at the Central Bank.
+
 # Life Vault Program
 The life vault program is a way for players to obtain creatures and plants not available in the world due to the world border. Life keepers are in charge of a species they choose. They have the responsibility to keep them safe and repopulate them. Upon request by any other member of the server, they must give them some of the offspring (saplings, seeds, animals, eggs, etc.), free of charge, in order for others to grow them as well.
 
